@@ -1,0 +1,3 @@
+D:\Projets\2025\Minesweeper\Minesweeper\x64\Debug\Minesweeper.vcxproj.MdMergeInputs.cache
+D:\Projets\2025\Minesweeper\Minesweeper\x64\Debug\Minesweeper.vcxproj.cppwinrt_plat.cache
+D:\Projets\2025\Minesweeper\Minesweeper\x64\Debug\Minesweeper.vcxproj.cppwinrt_comp.cache
