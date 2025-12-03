@@ -1,24 +1,2 @@
-﻿main.obj : error LNK2019: unresolved external symbol __imp_sfRenderWindow_create referenced in function main
-main.obj : error LNK2019: unresolved external symbol __imp_sfRenderWindow_destroy referenced in function main
-main.obj : error LNK2019: unresolved external symbol __imp_sfRenderWindow_close referenced in function main
-main.obj : error LNK2019: unresolved external symbol __imp_sfRenderWindow_isOpen referenced in function main
-main.obj : error LNK2019: unresolved external symbol __imp_sfRenderWindow_pollEvent referenced in function main
-main.obj : error LNK2019: unresolved external symbol __imp_sfRenderWindow_display referenced in function main
-main.obj : error LNK2019: unresolved external symbol __imp_sfRenderWindow_clear referenced in function main
-main.obj : error LNK2019: unresolved external symbol __imp_sfRenderWindow_drawSprite referenced in function main
-main.obj : error LNK2019: unresolved external symbol __imp_sfRenderWindow_drawText referenced in function main
-main.obj : error LNK2019: unresolved external symbol __imp_sfSprite_destroy referenced in function main
-main.obj : error LNK2019: unresolved external symbol __imp_sfText_destroy referenced in function main
-main.obj : error LNK2019: unresolved external symbol __imp_sfBlack referenced in function main
-Simplify.obj : error LNK2019: unresolved external symbol __imp_sfFont_createFromFile referenced in function CreateText
-Simplify.obj : error LNK2019: unresolved external symbol __imp_sfSprite_create referenced in function CreateSprite
-Simplify.obj : error LNK2019: unresolved external symbol __imp_sfSprite_setTexture referenced in function CreateSprite
-Simplify.obj : error LNK2019: unresolved external symbol __imp_sfText_create referenced in function CreateText
-Simplify.obj : error LNK2019: unresolved external symbol __imp_sfText_setString referenced in function CreateText
-Simplify.obj : error LNK2019: unresolved external symbol __imp_sfText_setFont referenced in function CreateText
-Simplify.obj : error LNK2019: unresolved external symbol __imp_sfText_setCharacterSize referenced in function CreateText
-Simplify.obj : error LNK2019: unresolved external symbol __imp_sfTexture_createFromFile referenced in function CreateSprite
-..\CSFML\lib\msvc\csfml-graphics.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
-..\CSFML\lib\msvc\csfml-window.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
-..\CSFML\lib\msvc\csfml-system.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
-D:\Projets\2025\Minesweeper\x64\Debug\Minesweeper.exe : fatal error LNK1120: 20 unresolved externals
+﻿  LINK : C:\Users\ptihu\Desktop\d-mineur-Hugo\MinesweeperCSFML.Hollow\x64\Debug\Minesweeper.exe introuvable ou non généré par la dernière édition de liens incrémentielle ; édition de liens complète en cours
+  Minesweeper.vcxproj -> C:\Users\ptihu\Desktop\d-mineur-Hugo\MinesweeperCSFML.Hollow\x64\Debug\Minesweeper.exe
